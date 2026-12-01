@@ -19,10 +19,18 @@ class Controles {
     let dx = 0;
     let dy = 0;
 
-    if (keyIsDown(teclas.esquerda)) dx -= 1;
-    if (keyIsDown(teclas.direita)) dx += 1;
-    if (keyIsDown(teclas.cima)) dy -= 1;
-    if (keyIsDown(teclas.baixo)) dy += 1;
+    if (keyIsDown(teclas.esquerda)){
+      dx -= 1;
+    }
+    if (keyIsDown(teclas.direita)){
+      dx += 1;
+    }
+    if (keyIsDown(teclas.cima)){
+      dy -= 1;
+    } 
+    if (keyIsDown(teclas.baixo)){
+      dy += 1;
+    }
 
     const tiro = keyIsDown(teclas.tiro);
 

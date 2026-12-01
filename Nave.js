@@ -40,4 +40,12 @@ class Nave extends Entidade {
   getMira(){
     return this.#mira;
   }
+
+  getEnergia(){
+    return this.#energia;
+  }
+
+  setEnergia(x){
+    this.#energia = x;
+  }
 }

@@ -5,8 +5,8 @@ async function setup() {
   const dadosControles = await loadJSON('controles.json');
   Controles.carregar(dadosControles);
   
-  n1 = new Nave(200, 200, 50, 50, 3);
-  n2 = new Nave(200, 100, 50, 50, 3);
+  n1 = new Nave(200, 200, 50, 50, 3, 0,100);
+  n2 = new Nave(200, 100, 50, 50, 3, 0,100);
 }
 
 function draw() {
@@ -44,6 +44,10 @@ function draw() {
     if (Colisor.verificar(municao[i], n2)) {
       if (municao[i].getTipo() === "Bala" && n2.getTipo() === "Nave") {
         console.log("Uma bala atingiu uma nave!");
+        let d = n2.getEnergia();
+        d--;
+        n2.setEnergia(d);
+        console.log(n2.getEnergia());
       }
     }
   }
