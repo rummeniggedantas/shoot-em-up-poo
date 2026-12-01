@@ -11,6 +11,7 @@ class Entidade {
     this.#altura = a;
   }
   show() {
+    fill("white");
     rect(this.#posX, this.#posY, this.#largura, this.#altura);
   }
 
